@@ -10,13 +10,14 @@ const fadeUp = {
 
 export default function About() {
   return (
-    <section id="about" className="relative overflow-visible bg-white py-20">
+    <section id="about" className="relative overflow-hidden bg-white py-20 md:overflow-visible">
       <Image
         src="/cofe-web/bg_img_hero.png"
         alt=""
         width={420}
         height={320}
         className="pointer-events-none absolute -left-10 -top-10 w-32 -scale-x-100 opacity-90 -z-10 md:-left-16 md:-top-14 md:w-104"
+        quality={100}
         aria-hidden="true"
       />
       <Image
@@ -25,6 +26,7 @@ export default function About() {
         width={520}
         height={260}
         className="pointer-events-none absolute -bottom-10 -left-10 w-56 opacity-85 md:-bottom-10 md:w-96 -scale-x-100"
+        quality={100}
         aria-hidden="true"
       />
 
@@ -60,6 +62,7 @@ export default function About() {
               width={420}
               height={420}
               className="h-full w-full object-contain drop-shadow-md brightness-90 contrast-110"
+              quality={100}
             />
           </div>
         </motion.div>

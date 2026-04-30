@@ -31,7 +31,7 @@ export default function Footer() {
       className="bg-white py-16"
     >
       <div
-        className="relative mx-auto w-full max-w-6xl overflow-hidden rounded-[32px] px-6 py-14 md:px-16"
+        className="relative mx-auto w-full max-w-6xl overflow-hidden rounded-[32px] px-4 py-10 sm:px-6 sm:py-14 md:px-16"
         style={{ backgroundColor: "#e8c99a" }}
       >
         {/* Coffee grinder — bottom left */}
@@ -40,7 +40,8 @@ export default function Footer() {
           alt=""
           width={240}
           height={240}
-          className="pointer-events-none absolute bottom-0 left-0 w-36 opacity-90 md:w-52"
+          className="pointer-events-none absolute bottom-0 left-0 hidden w-36 opacity-90 sm:block md:w-52"
+          quality={100}
           aria-hidden="true"
         />
 
@@ -48,16 +49,17 @@ export default function Footer() {
         <Image
           src="/cofe-web/Popularmenu%20Img.png"
           alt=""
-          width={220}
-          height={320}
-          className="pointer-events-none absolute bottom-0 right-0 hidden w-32 opacity-90 md:block md:w-44"
+          width={200}
+          height={350}
+          className="pointer-events-none absolute bottom-0 right-7 hidden w-32 opacity-90 md:block md:right-6 md:w-40"
+          quality={100}
           aria-hidden="true"
         />
 
-        <div className="relative z-10 grid grid-cols-1 gap-12 md:grid-cols-2">
+        <div className="relative z-10 grid grid-cols-1 gap-8 sm:gap-12 md:grid-cols-2">
 
           {/* Left column — centered */}
-          <div className="flex flex-col items-center gap-4 text-center">
+          <div className="flex flex-col items-center gap-4 text-center md:items-start md:pl-40 md:text-left">
             <p className="text-xl font-bold" style={{ color: "#3d1a00" }}>
               Made BY Bytorax
             </p>
@@ -67,6 +69,7 @@ export default function Footer() {
               width={120}
               height={120}
               className="h-16 w-16 opacity-90 md:h-20 md:w-20"
+              quality={100}
             />
             <p className="text-sm" style={{ color: "#3d1a00" }}>
               Passion meets precision in every pixel.
@@ -74,7 +77,7 @@ export default function Footer() {
           </div>
 
           {/* Right column — contact */}
-          <div className="flex flex-col gap-4">
+          <div className="flex flex-col items-center gap-4 text-center md:items-start md:text-left">
             <h3 className="text-xl font-bold" style={{ color: "#3d1a00" }}>
               Contact Us
             </h3>
@@ -83,7 +86,7 @@ export default function Footer() {
               <p>WWW.BrewBright.com</p>
               <p>+1 255-818-0032</p>
             </div>
-            <div className="flex flex-col gap-2 text-sm font-medium" style={{ color: "#3d1a00" }}>
+            <div className="flex flex-col items-center gap-2 text-sm font-medium md:items-start" style={{ color: "#3d1a00" }}>
               <div className="flex items-center gap-2">
                 <InstagramIcon />
                 <span>@BrewBright</span>

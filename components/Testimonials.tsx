@@ -38,6 +38,7 @@ export default function Testimonials() {
         width={520}
         height={260}
         className="pointer-events-none absolute -bottom-10 right-0 w-52 opacity-100 md:w-120"
+        quality={100}
         aria-hidden="true"
       />
 
@@ -52,7 +53,7 @@ export default function Testimonials() {
         </motion.h2>
 
         <div className="relative mt-12">
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-3 md:px-10">
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-6 md:px-10">
             {testimonials.map((item, index) => (
               <motion.article
                 key={item.name}
@@ -74,6 +75,7 @@ export default function Testimonials() {
                     width={64}
                     height={64}
                     className="absolute bottom-0 left-1/2 h-12 w-12 -translate-x-1/2 translate-y-1/2 rounded-full border-4 border-cream object-cover"
+                    quality={100}
                   />
                   <p className="text-sm font-semibold text-brown">
                     {item.name}

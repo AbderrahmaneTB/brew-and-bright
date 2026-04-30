@@ -17,6 +17,7 @@ export default function WhySpecial() {
         fill
         sizes="100vw"
         className="object-cover"
+        quality={100}
         priority={false}
         aria-hidden="true"
       />
@@ -64,6 +65,7 @@ export default function WhySpecial() {
             width={560}
             height={560}
             className="h-72 w-72 object-contain drop-shadow-lg md:h-[420px] md:w-[420px]"
+            quality={100}
           />
         </motion.div>
       </div>

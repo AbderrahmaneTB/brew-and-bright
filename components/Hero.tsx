@@ -24,6 +24,7 @@ export default function Hero() {
         width={520}
         height={420}
         className="pointer-events-none absolute right-0 top-0 w-52 opacity-100 md:w-80"
+        quality={100}
         aria-hidden="true"
       />
       <Image
@@ -32,6 +33,7 @@ export default function Hero() {
         width={520}
         height={420}
         className="pointer-events-none absolute -left-10 bottom-0 w-56 -scale-x-100 opacity-100 -z-10 md:-left-16 md:w-96"
+        quality={100}
         aria-hidden="true"
       />
       <Image
@@ -40,6 +42,7 @@ export default function Hero() {
         width={520}
         height={260}
         className="pointer-events-none absolute -bottom-10 right-0 w-60 opacity-90 -z-10 md:w-96"
+        quality={100}
         aria-hidden="true"
       />
 
@@ -106,6 +109,7 @@ export default function Hero() {
               width={520}
               height={520}
               className="h-72 w-72 object-contain drop-shadow-lg md:h-[420px] md:w-[420px]"
+              quality={100}
               priority
             />
             <div className="absolute right-2 top-6 flex items-center gap-1 rounded-full bg-white px-3 py-1 text-xs font-semibold text-brown shadow">
